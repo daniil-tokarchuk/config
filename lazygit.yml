@@ -1,0 +1,6 @@
+gui:
+  nerdFontsVersion: "3" # File icons
+  showRandomTip: false
+os:
+  editPreset: nvim-remote # From inside Neovim, `e` opens the file there
+disableStartupPopups: true

@@ -1,0 +1,6 @@
+Include config.local
+
+Host *
+	UseKeychain yes
+	AddKeysToAgent yes
+	IdentityFile ~/.ssh/ed
